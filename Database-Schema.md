@@ -1,4 +1,4 @@
-![DB Schema](https://cdn.discordapp.com/attachments/886336420552269847/887013394270527508/unknown.png)
+![DB Schema](https://cdn.discordapp.com/attachments/886336420552269847/887057098444247050/unknown.png)
 
 ## `Users`
 
@@ -34,7 +34,7 @@
 | id             | integer      | not null, primary key     |
 | userId         | integer      | not null                  |
 | drinkId        | integer      | not null                  |
-| servingStyleId | integer      |                           |
+| servingStyle   | string       |                           |
 | rating         | numeric(2,1) | not null                  |
 | comment        | string       |                           |
 | createdAt      | datetime     | not null                  |
@@ -42,14 +42,6 @@
 
 * `userId` references `Users` table
 * `drinkId` references `Drinks` table
-* `servingStyleId` references `ServingStyle` table
-
-## `ServingStyles`
-
-| column name    | data type    | details                   |
-|----------------|--------------|---------------------------|
-| id             | integer      | not null, primary key     |
-| servingStyle   | string       | not null                  |
 
 ## `Drinks`
 
