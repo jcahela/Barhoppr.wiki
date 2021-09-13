@@ -22,6 +22,7 @@
 * The Profile route will include the user's profile picture (placeholder for now), the users name, username, and a list of their recent activity (checkins made)
 ## Bonus:
 * Add friends list for each user
-* Add comments on checkins feeds, on the Bar Talk and Profile routes.
+* Add Global Bar Talk page that shows posts from every user regardless of friendship, and make the regular Bar Talk tab for your own posts and friends' posts.
+* Add comments on checkins feeds, on the Bar Talk route.
 * Add AWS to allow users to post pictures and add profile pics
 * Add Google Maps API so users can post their location or venue where they got the drink
