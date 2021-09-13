@@ -53,11 +53,12 @@
 
 ## `Drinks`
 
-| column name    | data type | details                   |
-|----------------|-----------|---------------------------|
-| id             | integer   | not null, primary key     |
-| name           | integer   | not null, unique          |
-| drinkImageUrl  | string    |                           |
-| description    | datetime  |                           |
-| createdAt      | datetime  | not null                  |
-| updatedAt      | datetime  | not null                  |
+| column name    | data type   | details                   |
+|----------------|-------------|---------------------------|
+| id             | integer     | not null, primary key     |
+| name           | integer     | not null, unique          |
+| drinkImageUrl  | string      |                           |
+| abv            | numeric(2,1)|                           |
+| description    | datetime    |                           |
+| createdAt      | datetime    | not null                  |
+| updatedAt      | datetime    | not null                  |
