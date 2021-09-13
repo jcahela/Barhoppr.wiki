@@ -1,4 +1,4 @@
-![DB Schema](https://cdn.discordapp.com/attachments/886336420552269847/887057098444247050/unknown.png)
+![DB Schema](https://cdn.discordapp.com/attachments/886336420552269847/887119937057980446/unknown.png)
 
 ## `Users`
 
