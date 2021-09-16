@@ -9,7 +9,7 @@
 * The full stack website will be hosted on Heroku
 ## 3. Checkins
 * Creating checkins:
-* Users can press a "+" button on the bottom-left of any page on the website to bring up a checkin form that appears at the middle of their screen
+* Users can press a "+" button on the top-left of the Bar Talk page to bring up a checkin form that appears at the middle of their screen
 * Users can choose a drink within the database that they'd like to checkin, with an optional comment of how they liked it, a required rating to enter (0-5), and serving style (draft, glass, bottle, can).
 * Viewing checkins:
 * Users can view their checkin activity in their profile page. The checkin list will show the checkin name, the drink that was checked in, their rating of that drink, any comments made about that drink.
