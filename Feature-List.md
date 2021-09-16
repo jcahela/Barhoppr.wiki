@@ -13,7 +13,7 @@
 * Users can choose a drink within the database that they'd like to checkin, with an optional comment of how they liked it, a required rating to enter (0-5), and serving style (draft, glass, bottle, can).
 * Viewing checkins:
 * Users can view their checkin activity in their profile page. The checkin list will show the checkin name, the drink that was checked in, their rating of that drink, any comments made about that drink.
-* Users can view the checkin activity of other users (regardless of friendship status) in the Bar Talk route.
+* Users can view the checkin activity of all users globally in the Bar Talk route.
 ## 4. Drinks
 * Users can view a list of drinks in the drinks page. Each drink will have a name, brief description, image, and rating associated with it (from user checkins).
 * Users can click a "+" icon next to each drink in the list to add a checkin of that drink (same form will pop up from the normal "+" button floating on the bottom-left of every page).
