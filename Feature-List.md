@@ -16,7 +16,7 @@
 * Users can view the checkin activity of all users globally in the Bar Talk route.
 ## 4. Drinks
 * Users can view a list of drinks in the drinks page. Each drink will have a name, brief description, image, and rating associated with it (from user checkins).
-* Users can click a "+" icon next to each drink in the list to add a checkin of that drink (same form will pop up from the normal "+" button floating on the bottom-left of every page).
+* Users can click a "+" icon next to each drink in the list to add a checkin of that drink (same form will pop up from the normal "+" button floating on the top-left of the Bar Talk page).
 ## 5. Profile
 * Users can view their profile at the Profile route.
 * The Profile route will include the user's profile picture (placeholder for now), the users name, username, and a list of their recent activity (checkins made)
