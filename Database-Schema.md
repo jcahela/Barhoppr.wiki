@@ -1,4 +1,4 @@
-![DB Schema](https://cdn.discordapp.com/attachments/886336420552269847/887119937057980446/unknown.png)
+![DB Schema](https://cdn.discordapp.com/attachments/886336420552269847/889307381379522610/schema.PNG)
 
 ## `Users`
 
@@ -13,19 +13,6 @@
 | profilePicture | string    | not null                  |
 | createdAt      | datetime  | not null                  |
 | updatedAt      | datetime  | not null                  |
-
-## `Friendships`
-
-| column name    | data type | details                   |
-|----------------|-----------|---------------------------|
-| id             | integer   | not null, primary key     |
-| user1          | integer   | not null                  |
-| user2          | string    | not null                  |
-| createdAt      | datetime  | not null                  |
-| updatedAt      | datetime  | not null                  |
-
-* `user1` references `Users` table
-* `user2` references `Users` table
 
 ## `Checkins`
 
